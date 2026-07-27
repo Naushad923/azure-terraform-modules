@@ -1,0 +1,9 @@
+[[rules]]
+id="admin_password"
+description="Detect admin_password"
+regex='''admin_password\s*=\s*"[^"]+"'''
+
+[[rules]]
+id="admin_username"
+description="Detect admin_username"
+regex='''admin_username\s*=\s*"[^"]+"'''
